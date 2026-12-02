@@ -52,3 +52,5 @@ for i in range(50):
     if d[i]==szam:
         db+=1
 print(f"A listában {db} db {szam}-os van.")
+
+print("proba")
